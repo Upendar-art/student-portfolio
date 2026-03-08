@@ -1,0 +1,44 @@
+body{
+font-family: Arial;
+margin:0;
+padding:0;
+}
+
+header{
+background:#500;
+color:skyblue;
+text-align:center;
+padding:20px;
+}
+
+nav a{
+color:yellow;
+margin:10px;
+text-decoration:none;
+}
+
+section{
+padding:20px;
+}
+
+footer{
+background:#300;
+color:pink;
+text-align:center;
+padding:10px;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:600px){
+
+nav{
+display:flex;
+flex-direction:column;
+}
+
+nav a{
+margin:5px;
+}
+
+}
